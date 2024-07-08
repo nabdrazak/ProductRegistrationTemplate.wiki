@@ -50,5 +50,5 @@ Function Details at Web Browser
     *  Add Product
 
 Sample Data For Some Functions With Postman
-1. Post {"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}
-2. {  "name":"Dragon Fruit" }
+1. Post `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
+2. Put `{  "name":"Dragon Fruit" }`

@@ -40,3 +40,11 @@ Function Details at Postman
 3. POST Url : http://localhost:8080/template/products/ Available Exceptions * Duplicate Id Exception
 4. PUT Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
 5. DELETE Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
+
+Function Details at Web Browser
+1. http://localhost:8080/home/
+    * Index page
+2. http://localhost:8080/home/list-products
+    * List Product
+3. http://localhost:8080/home/save-product
+    *  Add Product

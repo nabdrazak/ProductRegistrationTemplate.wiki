@@ -48,3 +48,7 @@ Function Details at Web Browser
     * List Product
 3. http://localhost:8080/home/save-product
     *  Add Product
+
+Sample Data For Some Functions With Postman
+1. Post {"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}
+2. {  "name":"Dragon Fruit" }

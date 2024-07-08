@@ -13,15 +13,17 @@ Product Details
 Functional Testing
 1) Test Product using Postman
 2) Test Product using Web Browser
-3) Main URL
+3) Main URL at Postman
     http://localhost:8080/template/products/
-4) Available Functions at Postman
+4) Main URL at Web Browser
+    http://localhost:8080/home/
+5) Available Functions at Postman
     > [GET]
     > [GET BY ID]
     > [POST]
     > [PUT]
     > [DELETE]
-5) Available Functions at Web Browser
+6) Available Functions at Web Browser
     > [GET]
     > [POST]
 
@@ -31,3 +33,10 @@ Type Of Exceptions
     > [Duplicate ID Exception]
 2) From Web Browser
     > [Duplicate ID Exception]
+
+Function Details at Postman
+1. GET Url : http://localhost:8080/template/products/
+2. GET BY ID Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
+3. POST Url : http://localhost:8080/template/products/ Available Exceptions * Duplicate Id Exception
+4. PUT Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
+5. DELETE Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception

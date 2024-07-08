@@ -55,3 +55,14 @@ Sample Data For Some Functions With Postman
 
 Sample Data For Some Functions With Web Browser
 1. ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8a66227a-b5ea-483d-881b-c13e4cdbeb02)
+
+Test Functions With Postman
+1. POST
+2. POST [DUPLICATE ID]
+3. GET
+4. GET BY ID
+5. GET BY ID [Product Not Found]
+6. PUT [Successfully Update Product]
+7. PUT [Product Not Found]
+8. DELETE [Successfully Delete Product]
+9. DELETE [Product Not Found]

@@ -52,3 +52,6 @@ Function Details at Web Browser
 Sample Data For Some Functions With Postman
 1. Post `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
 2. Put `{  "name":"Dragon Fruit" }`
+
+Sample Data For Some Functions With Web Browser
+1. ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8a66227a-b5ea-483d-881b-c13e4cdbeb02)

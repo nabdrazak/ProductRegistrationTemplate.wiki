@@ -24,3 +24,10 @@ Functional Testing
 5) Available Functions at Web Browser
     > [GET]
     > [POST]
+
+Type Of Exceptions
+1) From Postman
+    > [Product Not Found Exception]
+    > [Duplicate ID Exception]
+2) From Web Browser
+    > [Duplicate ID Exception]

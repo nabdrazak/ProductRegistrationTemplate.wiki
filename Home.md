@@ -16,11 +16,11 @@ Functional Testing
 3) Main URL
     http://localhost:8080/template/products/
 4) Available Functions at Postman
-    > GET
-    > GET BY ID
-    > POST
-    > PUT
-    > DELETE
+    > [GET]
+    > [GET BY ID]
+    > [POST]
+    > [PUT]
+    > [DELETE]
 5) Available Functions at Web Browser
-    > GET
-    > POST
+    > [GET]
+    > [POST]

@@ -1,4 +1,4 @@
-Welcome to the ProductRegistrationTemplate wiki!
+# Welcome to the ProductRegistrationTemplate wiki!
 
 Product Technologies
 1. Spring Boot

@@ -25,9 +25,10 @@ Functional Testing
     > [DELETE]
 6) Available Functions at Web Browser
     > [GET]
+    > [GET BY ID]
     > [POST]
-> PUT
-> DELETE
+    > [PUT]
+    > [DELETE]
 
 Type Of Exceptions
 1) From Postman

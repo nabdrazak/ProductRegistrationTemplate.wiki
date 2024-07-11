@@ -92,5 +92,7 @@ Test Functions With WEB Application
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8066aeb0-5c0d-47b1-be42-609f6efbce18)
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/2a9fd827-7dd9-4035-ac82-fac66c71be4b)
 4. Update Product
-
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/18b07c62-6805-4af3-9023-2e2b11eb0fb0)
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/57848e83-1b92-4f36-b35c-dd14787edd65)
 5. Delete Product
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/5dba4e5d-8d48-4eeb-846b-960f173b2197)

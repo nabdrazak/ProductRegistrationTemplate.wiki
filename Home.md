@@ -1,16 +1,16 @@
 # Welcome to the ProductRegistrationTemplate wiki!
 
-Product Technologies
+## Product Technologies
 1. Spring Boot
 2. Java 17
 3. Slf4j
 4. Thymeleaf
 
-Product Details
+## Product Details
 1. Server Port : 8080
 2. This application is a template for https://github.com/nabdrazak/ProductRegistration
 
-Functional Testing
+## Functional Testing
 1) Test Product using Postman
 2) Test Product using Web Browser
 3) Main URL at Postman
@@ -30,21 +30,21 @@ Functional Testing
     > [PUT]
     > [DELETE]
 
-Type Of Exceptions
+## Type Of Exceptions
 1) From Postman
     > [Product Not Found Exception]
     > [Duplicate ID Exception]
 2) From Web Browser
     > [Duplicate ID Exception]
 
-Function Details at Postman
+## Function Details at Postman
 1. GET Url : http://localhost:8080/template/products/
 2. GET BY ID Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
 3. POST Url : http://localhost:8080/template/products/ Available Exceptions * Duplicate Id Exception
 4. PUT Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
 5. DELETE Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
 
-Function Details at Web Browser
+## Function Details at Web Browser
 1. http://localhost:8080/home/
     * Index page
 2. http://localhost:8080/home/list-products
@@ -56,14 +56,14 @@ Function Details at Web Browser
 5. http://localhost:8080/home/update-product/{id}
     *  Update Product
 
-Sample Data For Some Functions With Postman
+## Sample Data For Some Functions With Postman
 1. Post `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
 2. Put `{  "name":"Dragon Fruit" }`
 
-Sample Data For Some Functions With Web Browser
+## Sample Data For Some Functions With Web Browser
 1. ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8a66227a-b5ea-483d-881b-c13e4cdbeb02)
 
-Test Functions With Postman
+## Test Functions With Postman
 1. POST
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/777a292e-ba44-431e-af08-c224bd82c083)
 2. POST [DUPLICATE ID]
@@ -83,7 +83,7 @@ Test Functions With Postman
 9. DELETE [Product Not Found]
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/ce5efe9e-834f-4e01-863c-a081c40a2b6c)
 
-Test Functions With WEB Application
+## Test Functions With WEB Application
 1. Index page
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/f703188f-f435-4dc7-9ab4-382b0c1f6381)
 2. List Products

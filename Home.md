@@ -31,13 +31,13 @@
     > [DELETE]
 
 ## Type Of Exceptions
-1) From Postman
+1) At Postman
     > [Product Not Found Exception]
     > [Duplicate ID Exception]
-2) From Web Browser
+2) At Web Browser
     > [Duplicate ID Exception]
 
-## Function Details at Postman
+## URL Details at Postman
 1. GET Url : http://localhost:8080/template/products/
 2. GET BY ID Url : http://localhost:8080/template/products/9 Available Exceptions * Product Not Found Exception
 3. POST Url : http://localhost:8080/template/products/ Available Exceptions * Duplicate Id Exception

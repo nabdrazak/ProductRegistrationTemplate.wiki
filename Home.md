@@ -65,11 +65,20 @@ Sample Data For Some Functions With Web Browser
 
 Test Functions With Postman
 1. POST
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/777a292e-ba44-431e-af08-c224bd82c083)
 2. POST [DUPLICATE ID]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/2952af8c-ecbb-4f01-bcb3-b6c8955754ea)
 3. GET
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/313bce6c-874d-4b03-a7d2-105889bad7aa)
 4. GET BY ID
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/907cbf82-3ef9-4de5-a04f-ebd35d410e9e)
 5. GET BY ID [Product Not Found]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/19341508-912f-4e57-bac9-13ae6d8fe39b)
 6. PUT [Successfully Update Product]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/f97a0650-9015-4ef9-bf46-df7bea7403b1)
 7. PUT [Product Not Found]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/755f7df3-10d3-47c1-a8b6-4e046fbffa1e)
 8. DELETE [Successfully Delete Product]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8cd9596a-707a-4bb9-99b6-f982efc3c508)
 9. DELETE [Product Not Found]
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/ce5efe9e-834f-4e01-863c-a081c40a2b6c)

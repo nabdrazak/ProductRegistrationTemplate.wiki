@@ -82,3 +82,15 @@ Test Functions With Postman
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8cd9596a-707a-4bb9-99b6-f982efc3c508)
 9. DELETE [Product Not Found]
 ![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/ce5efe9e-834f-4e01-863c-a081c40a2b6c)
+
+Test Functions With WEB Application
+1. Index page
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/f703188f-f435-4dc7-9ab4-382b0c1f6381)
+2. List Products
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/420c9c0a-5fac-4885-bc4c-c9dd0e8faed5)
+3. Add Product
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/8066aeb0-5c0d-47b1-be42-609f6efbce18)
+![image](https://github.com/nabdrazak/ProductRegistrationTemplate/assets/13074850/2a9fd827-7dd9-4035-ac82-fac66c71be4b)
+4. Update Product
+
+5. Delete Product

@@ -48,6 +48,10 @@ Function Details at Web Browser
     * List Product
 3. http://localhost:8080/home/save-product
     *  Add Product
+4. http://localhost:8080/home/delete-product/{id}
+    *  Delete Product
+5. http://localhost:8080/home/update-product/{id}
+    *  Update Product
 
 Sample Data For Some Functions With Postman
 1. Post `{"products":[{"id":"9","name":"Sticky Bean"},{"id":"10","name":"PineApples"}]}`
